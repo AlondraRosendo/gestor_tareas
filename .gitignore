@@ -1,0 +1,20 @@
+# Archivos de configuración con credenciales sensibles
+includes/config.php
+includes/db.php
+
+# Archivos de entorno
+.env
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+*.log
+
+# Carpetas de dependencias (si las usas)
+vendor/
+node_modules/
+
+# Archivos temporales
+*.tmp
+*.bak
+*~

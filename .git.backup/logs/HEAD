@@ -1,0 +1,28 @@
+0000000000000000000000000000000000000000 d8a80ec259c05f10fe6d462e787c2ebff1e23e0d AlondraRosendo <alondra.cayer@gmailcom> 1768545627 -0600	commit (initial): Version Gestor de Tareas
+d8a80ec259c05f10fe6d462e787c2ebff1e23e0d b74dfe205867f1ab22625634bedc595653d15426 AlondraRosendo <alondra.cayer@gmailcom> 1768545969 -0600	commit: Version Gestor de Tareas
+b74dfe205867f1ab22625634bedc595653d15426 55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 AlondraRosendo <alondra.cayer@gmailcom> 1768547149 -0600	commit: first commit
+55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768547158 -0600	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 AlondraRosendo <alondra.cayer@gmailcom> 1768547158 -0600	Branch: renamed refs/heads/master to refs/heads/main
+55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768547187 -0600	Branch: renamed refs/heads/main to refs/heads/master
+0000000000000000000000000000000000000000 55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 AlondraRosendo <alondra.cayer@gmailcom> 1768547187 -0600	Branch: renamed refs/heads/main to refs/heads/master
+55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768547442 -0600	Branch: renamed refs/heads/master to refs/heads/master
+55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 AlondraRosendo <alondra.cayer@gmailcom> 1768547442 -0600	Branch: renamed refs/heads/master to refs/heads/master
+55ae722dbda3be280cbd7bd041d5dfe06bcd9ec0 de9f2d7b38abd2a8ea576ac1d5cc99beac46d7bd AlondraRosendo <alondra.cayer@gmailcom> 1768547558 -0600	commit: Primer commit - proyecto gestor de tareas
+de9f2d7b38abd2a8ea576ac1d5cc99beac46d7bd 117279197ad7402e4c2d2acbe9380639b4b478c1 AlondraRosendo <alondra.cayer@gmailcom> 1768569797 -0600	commit: Primer commit - proyecto inicial
+117279197ad7402e4c2d2acbe9380639b4b478c1 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768569881 -0600	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 117279197ad7402e4c2d2acbe9380639b4b478c1 AlondraRosendo <alondra.cayer@gmailcom> 1768569881 -0600	Branch: renamed refs/heads/master to refs/heads/main
+117279197ad7402e4c2d2acbe9380639b4b478c1 1a8c0eb6e2981dea793ad2c679aef01f160cc585 AlondraRosendo <alondra.cayer@gmailcom> 1768605572 -0600	commit: ✨ Actualizar dashboard con permisos y refactorizar archivos
+1a8c0eb6e2981dea793ad2c679aef01f160cc585 6dde3221ae88b6f80248d50d5bd4568ac12421c1 AlondraRosendo <alondra.cayer@gmailcom> 1768606927 -0600	commit: Primer commit: Sistema gestor de tareas
+6dde3221ae88b6f80248d50d5bd4568ac12421c1 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768606946 -0600	Branch: renamed refs/heads/main to refs/heads/main
+6dde3221ae88b6f80248d50d5bd4568ac12421c1 6dde3221ae88b6f80248d50d5bd4568ac12421c1 AlondraRosendo <alondra.cayer@gmailcom> 1768606946 -0600	Branch: renamed refs/heads/main to refs/heads/main
+6dde3221ae88b6f80248d50d5bd4568ac12421c1 6aecf792da32ae28791241d19bea4cb2953a98dd AlondraRosendo <alondra.cayer@gmailcom> 1768607786 -0600	commit: Primer commit: Sistema gestor de tareas
+6aecf792da32ae28791241d19bea4cb2953a98dd 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768607836 -0600	Branch: renamed refs/heads/main to refs/heads/main
+6aecf792da32ae28791241d19bea4cb2953a98dd 6aecf792da32ae28791241d19bea4cb2953a98dd AlondraRosendo <alondra.cayer@gmailcom> 1768607836 -0600	Branch: renamed refs/heads/main to refs/heads/main
+6aecf792da32ae28791241d19bea4cb2953a98dd 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768608005 -0600	Branch: renamed refs/heads/main to refs/heads/main
+6aecf792da32ae28791241d19bea4cb2953a98dd 6aecf792da32ae28791241d19bea4cb2953a98dd AlondraRosendo <alondra.cayer@gmailcom> 1768608005 -0600	Branch: renamed refs/heads/main to refs/heads/main
+6aecf792da32ae28791241d19bea4cb2953a98dd 98ad1677738735035b76c5a6ec7ffc9a67b68505 AlondraRosendo <alondra.cayer@gmailcom> 1768608890 -0600	commit: Gestor Tareas
+98ad1677738735035b76c5a6ec7ffc9a67b68505 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768609000 -0600	Branch: renamed refs/heads/main to refs/heads/main
+98ad1677738735035b76c5a6ec7ffc9a67b68505 98ad1677738735035b76c5a6ec7ffc9a67b68505 AlondraRosendo <alondra.cayer@gmailcom> 1768609000 -0600	Branch: renamed refs/heads/main to refs/heads/main
+98ad1677738735035b76c5a6ec7ffc9a67b68505 0000000000000000000000000000000000000000 AlondraRosendo <alondra.cayer@gmailcom> 1768609178 -0600	Branch: renamed refs/heads/main to refs/heads/main
+98ad1677738735035b76c5a6ec7ffc9a67b68505 98ad1677738735035b76c5a6ec7ffc9a67b68505 AlondraRosendo <alondra.cayer@gmailcom> 1768609178 -0600	Branch: renamed refs/heads/main to refs/heads/main
+98ad1677738735035b76c5a6ec7ffc9a67b68505 e75644fb19b895a509b4927be629b0c7e70b2c3f AlondraRosendo <alondra.cayer@gmailcom> 1768627862 -0600	commit: Proteger credenciales y agregar archivos example
